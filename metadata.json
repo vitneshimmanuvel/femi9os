@@ -1,0 +1,8 @@
+{
+  "name": "Femi9 CoreOS",
+  "description": "Enterprise-grade CRM and ERP ecosystem for Femi9, featuring AI-powered lead management, order tracking, HRMS, and advanced Gemini-driven media generation and analysis tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
